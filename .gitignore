@@ -1,0 +1,13 @@
+**/__pycache__/
+*.nsys-rep
+*.qdstrm
+infiniPipe/profiler/logs/
+.VSCodeCounter
+infiniPipe/solver/logs/
+infiniPipe/solver/profiled_meta/
+logs_formal/
+logs_old/
+*.log
+**/build/
+**/*.so
+saved_checkpoints/

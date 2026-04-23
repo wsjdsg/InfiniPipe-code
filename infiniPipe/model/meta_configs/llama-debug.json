@@ -1,0 +1,18 @@
+{
+  "n_layer": 4,
+  "hidden_size": 4096,
+  "n_head": 32,
+  "num_query_groups": 8,
+  "ffn_hidden_size": 14336,
+  "vocab_size": 128256,
+  "max_position_embedding": 131072,
+  "rope_theta": 500000.0,
+  "rope_percent": 1.0,
+  "rope_scaling": true,
+  "rope_scaling_factor": 8.0,
+  "rope_scaling_low_freq_factor": 1.0,
+  "rope_scaling_high_freq_factor": 4.0,
+  "rope_scaling_original_max_position_embeddings": 8192,
+  "rms_norm_epsilon": 1e-05,
+  "untie_embeddings_and_output_weights": true
+}

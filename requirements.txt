@@ -1,0 +1,15 @@
+torchaudio==2.9.0
+transformers==4.45.2 
+h5py>=3.11.0
+attrs>=23.2.0
+yacs>=0.1.8
+six>=1.16.0
+sentencepiece>=0.2.0
+pybind11>=2.13.1
+accelerate
+safetensors
+scikit-learn
+matplotlib
+sortedcontainers
+pyscipopt
+dill

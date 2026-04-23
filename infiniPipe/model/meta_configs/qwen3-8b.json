@@ -1,0 +1,16 @@
+{
+  "vocab_size": 151936,
+  "hidden_size": 4096,
+  "n_head": 32,
+  "head_dim": 128,
+  "num_query_groups": 8,
+  "ffn_hidden_size": 12288,
+  "n_layer": 36,
+  "max_position_embedding": 40960,
+  "rope_theta": 1000000.0,
+  "rope_percent": 1.0,
+  "rope_scaling": false,
+  "rms_norm_epsilon": 1e-6,
+  "untie_embeddings_and_output_weights": true,
+  "qk_layernorm": true
+}
