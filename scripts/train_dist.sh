@@ -59,12 +59,12 @@ MODEL_ARGS="
     --model_name ${MODEL_NAME}"
 
 TRAIN_ARGS="
-    --global_train_batch_size  ${GLOBAL_TRAIN_BATCH_SIZE:-512}\
+    --global_train_batch_size  ${GLOBAL_TRAIN_BATCH_SIZE:-128}\
     --epochs ${EPOCHS:-1} \
     --lr ${LR:-1e-4} \
     --adam_weight_decay ${ADAM_WEIGHT_DECAY:-0.001}\
     --clip_grad ${CLIP_GRAD:-1.0} \
-    --train_iters ${TRAIN_ITERS:-4}\
+    --train_iters ${TRAIN_ITERS:-10}\
     "
 # --reduce_grad_no_sync
 
@@ -74,7 +74,7 @@ PARALLEL_ARGS="
     --mixed_precision ${MIXED_PRECISION:-bf16} \
     --backward_prefetch \
     --forward_prefetch \
-    --seq_length ${SEQ_LENGTH:-2048} \
+    --seq_length ${SEQ_LENGTH:-64000} \
     --dataset ${DATASET} \
     --split_type ${SPLIT_TYPE:-DYNAMIC_SPLIT}\
     --schedule_type InfiniPipe_adap_ckpt \
@@ -85,4 +85,4 @@ PARALLEL_ARGS="
     --checkpoint_path ${CONVERTED_CHECKPOINT_PATH} \
     "
 
-${LAUNCHER} ${TRAINER} ${MODEL_ARGS} ${TRAIN_ARGS} ${PARALLEL_ARGS} ${EXTRA_ARGS} --verbose
+${LAUNCHER} ${TRAINER} ${MODEL_ARGS} ${TRAIN_ARGS} ${PARALLEL_ARGS} ${EXTRA_ARGS} --profile_mode pipe --verbose
